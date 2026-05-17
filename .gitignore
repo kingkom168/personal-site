@@ -1,0 +1,8 @@
+.superpowers/
+dist/
+dev-server.log
+dev-server.err
+.dev-server.pid
+/zhaopian1.jpg
+/zhaopian2.jpg
+*.docx
